@@ -1,6 +1,6 @@
 # Tweet Search: Flask + PostgreSQL full-text search over 31.5M tweets
 
-[![CI](https://github.com/Luis-Heredia-Vasquez/csci143-final-project-clean/actions/workflows/build.yml/badge.svg)](https://github.com/Luis-Heredia-Vasquez/csci143-final-project-clean/actions/workflows/build.yml)
+[![CI](https://github.com/Luis-Heredia-Vasquez/tweet-search-app/actions/workflows/build.yml/badge.svg)](https://github.com/Luis-Heredia-Vasquez/tweet-search-app/actions/workflows/build.yml)
 
 **Live demo:** https://tweet-search-app.vercel.app/
 
